@@ -1,0 +1,3 @@
+com\example\controllers\TestServlet.class
+com\example\controllers\EmailListServlet.class
+com\example\models\User.class
